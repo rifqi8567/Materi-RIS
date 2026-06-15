@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Membuat Form pada HTML</title>
+</head>
+    <body>
+        <form>
+            <fieldset style="border: 2px double black;">
+
+                <legend >Formulir Calon Pegawai</legend>
+
+                <img src="logo3-removebg-preview.png" alt="" width="300" height="200" style="display: block; margin-left: auto; margin-right: auto;">
+
+
+               <fieldset style="border: 2px double black;">
+                 <p>
+                    <label for="nama">Nama:</label>
+                    <input type="text" name="nama" id="nama">
+                </p>
+
+                <p>
+                    <label for="alamat">Alamat:</label>
+                    <input type="text" name="alamat" id="alamat">
+                </p>
+
+                <p>
+                    <label for="pass">Password:</label>
+                    <input type="password" name="pass" id="pass">
+                </p>
+
+
+                <p>
+                    Jenis Kelamin:<br>
+                    <label><input type="radio" name="jk" value="laki-laki" checked> Laki - Laki</label>
+                    <label><input type="radio" name="jk" value="perempuan"> Perempuan</label>
+                </p>
+
+                <p>
+                    Bahasa pemrograman yang dikuasai:<br>
+                    <label><input type="checkbox" name="web" value="web"> Web</label>
+                    <label><input type="checkbox" name="mobile" value="mobile"> MOBILE</label>
+                    <label><input type="checkbox" name="desk" value="desktop"> DESKTOP</label>
+                </p>
+
+
+                <label for="kota">Kota asal:</label>
+                <select name="kota" id="kota">
+                    <option value="">-- Pilih kota --</option>
+                    <option value="semarang">Semarang</option>
+                    <option value="bandung">Bandung</option>
+                </select>
+
+
+                <p>
+                    Apa yang Membuat Kami harus memilih Anda?:<br>
+                    <textarea name="alasan" rows="10" cols="60" placeholder="Tulis jawaban Anda di sini"></textarea>
+                </p>
+
+                <p><input type="submit" value="Proses"></p>
+               </fieldset>
+            </fieldset>
+        </form>
+  </body>
+</html>

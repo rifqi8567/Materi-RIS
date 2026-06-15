@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roadmap Pembelajaran Dart — PWM Pesantren</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Slide Navigation -->
+    <div class="slide-nav">
+      <button class="nav-btn prev-btn" id="prevBtn" onclick="changeSlide(-1)">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+      <div class="slide-counter" id="slideCounter">1 / 8</div>
+      <button class="nav-btn next-btn" id="nextBtn" onclick="changeSlide(1)">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Slide Dots -->
+    <div class="slide-dots" id="slideDots"></div>
+
+    <!-- ==================== SLIDE 1: COVER ==================== -->
+    <section class="slide slide-dark active" id="slide-0">
+      <div class="slide-inner cover-slide">
+        <div class="cover-bg-elements">
+          <div class="cover-circle c1"></div>
+          <div class="cover-circle c2"></div>
+          <div class="cover-circle c3"></div>
+          <div class="cover-line cl1"></div>
+          <div class="cover-line cl2"></div>
+          <div class="cover-line cl3"></div>
+        </div>
+        <div class="cover-content">
+          <div class="cover-badge">📘 Materi Pembelajaran 2025</div>
+          <div class="cover-logo">
+            <img src="Dart1.png" alt="Dart Logo" class="dart-logo" />
+          </div>
+          <h1 class="cover-title">Roadmap</h1>
+          <h2 class="cover-subtitle">
+            Pembelajaran <span class="gradient-text">Dart</span>
+          </h2>
+          <p class="cover-desc">
+            Kuasai pemrograman Dart dari dasar hingga mahir melalui 24 pertemuan
+            terstruktur
+          </p>
+          <div class="cover-stats">
+            <div class="stat-item">
+              <span class="stat-number">24</span>
+              <span class="stat-label">Pertemuan</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">5</span>
+              <span class="stat-label">Fase</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">1</span>
+              <span class="stat-label">Mini Project</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 2: OVERVIEW ROADMAP ==================== -->
+    <section class="slide slide-light" id="slide-1">
+      <div class="slide-inner">
+        <div class="slide-header-light">
+          <span class="header-badge blue">Vision Setting</span>
+          <h2 class="slide-title-dark">Roadmap Tahapan Pembelajaran Dart</h2>
+          <p class="slide-subtitle-dark">
+            Perjalanan belajar dari dasar hingga mahir
+          </p>
+        </div>
+        <div class="overview-roadmap">
+          <svg
+            class="roadmap-svg"
+            viewBox="-20 -50 1260 600"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <!-- Main Path -->
+            <defs>
+              <linearGradient id="pathGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color: #4a9bd9; stop-opacity: 1" />
+                <stop offset="40%" style="stop-color: #2b7bb9; stop-opacity: 1" />
+                <stop offset="70%" style="stop-color: #38b2ac; stop-opacity: 1" />
+                <stop offset="100%" style="stop-color: #48bb78; stop-opacity: 1" />
+              </linearGradient>
+              <filter id="pathShadow">
+                <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="rgba(74,155,217,0.3)" />
+              </filter>
+              <filter id="nodeShadow">
+                <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.15)" />
+              </filter>
+            </defs>
+            <!-- Winding Path -->
+            <path
+              d="M 80 440 Q 180 440, 230 370 Q 280 300, 380 280 Q 480 260, 560 200 Q 640 140, 730 155 Q 820 170, 880 120 Q 940 70, 1040 90 L 1120 60"
+              stroke="url(#pathGrad1)"
+              stroke-width="14"
+              fill="none"
+              stroke-linecap="round"
+              filter="url(#pathShadow)"
+              class="animate-path"
+            />
+
+            <!-- Nodes -->
+            <g class="roadmap-node" filter="url(#nodeShadow)">
+              <circle cx="80" cy="440" r="42" fill="white" stroke="#4A9BD9" stroke-width="3.5" />
+              <text x="80" y="450" text-anchor="middle" font-size="30" fill="#4A9BD9">🚀</text>
+              <text x="80" y="505" text-anchor="middle" font-size="18" fill="#2D3748" font-weight="700">Fase 1</text>
+              <text x="80" y="528" text-anchor="middle" font-size="14" fill="#718096">Fondasi Dart</text>
+            </g>
+            <g class="roadmap-node" filter="url(#nodeShadow)">
+              <circle cx="380" cy="280" r="42" fill="white" stroke="#3B82C4" stroke-width="3.5" />
+              <text x="380" y="290" text-anchor="middle" font-size="30" fill="#3B82C4">📦</text>
+              <text x="380" y="345" text-anchor="middle" font-size="18" fill="#2D3748" font-weight="700">Fase 2</text>
+              <text x="380" y="368" text-anchor="middle" font-size="14" fill="#718096">Data &amp; Flow</text>
+            </g>
+            <g class="roadmap-node" filter="url(#nodeShadow)">
+              <circle cx="560" cy="200" r="42" fill="white" stroke="#2B90B6" stroke-width="3.5" />
+              <text x="560" y="210" text-anchor="middle" font-size="30" fill="#2B90B6">⚙️</text>
+              <text x="560" y="138" text-anchor="middle" font-size="18" fill="#2D3748" font-weight="700">Fase 3</text>
+              <text x="560" y="115" text-anchor="middle" font-size="14" fill="#718096">Functions</text>
+            </g>
+            <g class="roadmap-node" filter="url(#nodeShadow)">
+              <circle cx="880" cy="120" r="42" fill="white" stroke="#38B2AC" stroke-width="3.5" />
+              <text x="880" y="130" text-anchor="middle" font-size="30" fill="#38B2AC">🏗️</text>
+              <text x="880" y="185" text-anchor="middle" font-size="18" fill="#2D3748" font-weight="700">Fase 4</text>
+              <text x="880" y="208" text-anchor="middle" font-size="14" fill="#718096">OOP Dasar</text>
+            </g>
+            <g class="roadmap-node" filter="url(#nodeShadow)">
+              <circle cx="1120" cy="80" r="42" fill="white" stroke="#48BB78" stroke-width="3.5" />
+              <text x="1120" y="90" text-anchor="middle" font-size="30" fill="#48BB78">🎯</text>
+              <text x="1120" y="30" text-anchor="middle" font-size="18" fill="#2D3748" font-weight="700">Fase 5</text>
+              <text x="1120" y="7" text-anchor="middle" font-size="14" fill="#718096">OOP Lanjutan</text>
+            </g>
+            <!-- Small milestone dots -->
+            <circle cx="230" cy="370" r="8" fill="#4A9BD9" opacity="0.5" class="pulse-dot" />
+            <circle cx="470" cy="245" r="8" fill="#3B82C4" opacity="0.5" class="pulse-dot" />
+            <circle cx="650" cy="148" r="8" fill="#2B90B6" opacity="0.5" class="pulse-dot" />
+            <circle cx="780" cy="158" r="8" fill="#38B2AC" opacity="0.5" class="pulse-dot" />
+            <circle cx="1040" cy="90" r="8" fill="#48BB78" opacity="0.5" class="pulse-dot" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: FASE 1 — FONDASI DART ==================== -->
+    <section class="slide slide-dark" id="slide-2">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <span class="phase-badge phase-1">FASE 1</span>
+          <h2 class="slide-title">Fondasi Dart</h2>
+          <p class="slide-subtitle-text">
+            Pertemuan 1 — 4 &nbsp;|&nbsp; Dasar pemrograman Dart
+          </p>
+        </div>
+        <div class="roadmap-path-section">
+          <svg
+            class="path-svg-horizontal"
+            viewBox="-20 -10 1160 380"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <defs>
+              <linearGradient id="fase1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color: #4a9bd9" />
+                <stop offset="100%" style="stop-color: #6bb5e8" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M 60 260 Q 160 260, 240 180 Q 320 100, 460 120 Q 600 140, 680 190 Q 760 240, 880 220 Q 1000 200, 1080 140"
+              stroke="url(#fase1Grad)"
+              stroke-width="14"
+              fill="none"
+              stroke-linecap="round"
+              filter="url(#pathShadow)"
+              class="animate-path"
+            />
+
+            <!-- Node 1: Introduction to Dart -->
+            <g class="node-group" data-pertemuan="1">
+              <circle cx="60" cy="260" r="40" fill="white" stroke="#4A9BD9" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="60" y="254" text-anchor="middle" font-size="18" fill="#4A9BD9" font-weight="700">P1</text>
+              <text x="60" y="274" text-anchor="middle" font-size="20" fill="#718096">🔍</text>
+            </g>
+            <g class="node-label">
+              <text x="60" y="322" text-anchor="middle" font-size="15" fill="white" font-weight="600">Introduction to Dart</text>
+            </g>
+
+            <!-- Node 2: Variables, Operators, Comments -->
+            <g class="node-group" data-pertemuan="2">
+              <circle cx="370" cy="115" r="40" fill="white" stroke="#4FA3DD" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="370" y="109" text-anchor="middle" font-size="18" fill="#4FA3DD" font-weight="700">P2</text>
+              <text x="370" y="129" text-anchor="middle" font-size="20" fill="#718096">📝</text>
+            </g>
+            <g class="node-label">
+              <text x="370" y="55" text-anchor="middle" font-size="15" fill="white" font-weight="600">Variables, Operators,</text>
+              <text x="370" y="75" text-anchor="middle" font-size="15" fill="white" font-weight="600">Comments</text>
+            </g>
+
+            <!-- Node 3: Tipe Data -->
+            <g class="node-group" data-pertemuan="3">
+              <circle cx="680" cy="190" r="40" fill="white" stroke="#55ABE1" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="680" y="184" text-anchor="middle" font-size="18" fill="#55ABE1" font-weight="700">P3</text>
+              <text x="680" y="204" text-anchor="middle" font-size="20" fill="#718096">🔢</text>
+            </g>
+            <g class="node-label">
+              <text x="680" y="252" text-anchor="middle" font-size="15" fill="white" font-weight="600">Number, Boolean, String,</text>
+              <text x="680" y="272" text-anchor="middle" font-size="14" fill="#a0aec0">Dynamic, Konversi Tipe Data</text>
+            </g>
+
+            <!-- Node 4: Operator -->
+            <g class="node-group" data-pertemuan="4">
+              <circle cx="1080" cy="140" r="40" fill="white" stroke="#5BB3E5" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="1080" y="134" text-anchor="middle" font-size="18" fill="#5BB3E5" font-weight="700">P4</text>
+              <text x="1080" y="154" text-anchor="middle" font-size="20" fill="#718096">➕</text>
+            </g>
+            <g class="node-label">
+              <text x="1080" y="72" text-anchor="middle" font-size="15" fill="white" font-weight="600">Operator Aritmatika,</text>
+              <text x="1080" y="92" text-anchor="middle" font-size="15" fill="white" font-weight="600">Perbandingan, Penugasan,</text>
+              <text x="1080" y="112" text-anchor="middle" font-size="14" fill="#a0aec0">Logika, Type Test</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: FASE 2 — STRUKTUR DATA & CONTROL FLOW ==================== -->
+    <section class="slide slide-light" id="slide-3">
+      <div class="slide-inner">
+        <div class="slide-header-light">
+          <span class="phase-badge phase-2">FASE 2</span>
+          <h2 class="slide-title-dark">Struktur Data & Control Flow</h2>
+          <p class="slide-subtitle-dark">
+            Pertemuan 5 — 6 &nbsp;|&nbsp; Koleksi data & pengulangan
+          </p>
+        </div>
+        <div class="fase2-cards">
+          <div class="topic-card-large">
+            <div class="topic-card-header tcl-blue">
+              <div class="topic-number">P5</div>
+              <div class="topic-icon">📦</div>
+            </div>
+            <div class="topic-card-body">
+              <h3>Struktur Data & Percabangan</h3>
+              <div class="topic-tags">
+                <span class="topic-tag">List</span>
+                <span class="topic-tag">Set</span>
+                <span class="topic-tag">Map</span>
+                <span class="topic-tag">Symbol</span>
+                <span class="topic-tag">If dan Else</span>
+                <span class="topic-tag">Switch Case</span>
+                <span class="topic-tag">Break dan Continue</span>
+              </div>
+            </div>
+          </div>
+          <div class="path-connector-h">
+            <svg viewBox="0 0 120 60" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="connGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" style="stop-color: #6366f1" />
+                  <stop offset="100%" style="stop-color: #8b5cf6" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M 10 30 Q 60 10, 110 30"
+                stroke="url(#connGrad)"
+                stroke-width="4"
+                fill="none"
+                stroke-linecap="round"
+                stroke-dasharray="8 4"
+              />
+              <circle cx="60" cy="18" r="5" fill="#7C3AED" />
+            </svg>
+          </div>
+          <div class="topic-card-large">
+            <div class="topic-card-header tcl-purple">
+              <div class="topic-number">P6</div>
+              <div class="topic-icon">🔄</div>
+            </div>
+            <div class="topic-card-body">
+              <h3>Null Safety & Pengulangan</h3>
+              <div class="topic-tags">
+                <span class="topic-tag">Null</span>
+                <span class="topic-tag">Ternary Operator</span>
+                <span class="topic-tag">Null Safety</span>
+                <span class="topic-tag">For Loop</span>
+                <span class="topic-tag">While Loop</span>
+                <span class="topic-tag">Do While Loop</span>
+                <span class="topic-tag">For In</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: FASE 3 — FUNCTIONS ==================== -->
+    <section class="slide slide-dark" id="slide-4">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <span class="phase-badge phase-3">FASE 3</span>
+          <h2 class="slide-title">Functions</h2>
+          <p class="slide-subtitle-text">
+            Pertemuan 7 — 10 &nbsp;|&nbsp; Fungsi dasar hingga lanjutan
+          </p>
+        </div>
+        <div class="roadmap-path-section">
+          <svg
+            class="path-svg-horizontal"
+            viewBox="-20 -10 1160 400"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <defs>
+              <linearGradient id="fase3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color: #38b2ac" />
+                <stop offset="100%" style="stop-color: #4fd1c5" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M 60 280 Q 160 280, 240 200 Q 320 120, 440 140 Q 560 160, 660 100 Q 760 40, 880 70 Q 960 85, 1080 55"
+              stroke="url(#fase3Grad)"
+              stroke-width="14"
+              fill="none"
+              stroke-linecap="round"
+              filter="url(#pathShadow)"
+              class="animate-path"
+            />
+
+            <!-- Node 7: Function, Parameter -->
+            <g class="node-group">
+              <circle cx="60" cy="280" r="40" fill="white" stroke="#38B2AC" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="60" y="274" text-anchor="middle" font-size="18" fill="#38B2AC" font-weight="700">P7</text>
+              <text x="60" y="294" text-anchor="middle" font-size="20" fill="#718096">🏠</text>
+            </g>
+            <g class="node-label">
+              <text x="60" y="342" text-anchor="middle" font-size="15" fill="white" font-weight="600">Function, Parameter,</text>
+              <text x="60" y="362" text-anchor="middle" font-size="14" fill="#a0aec0">Optional, Named, Return Value</text>
+            </g>
+
+            <!-- Node 8: Short Expression -->
+            <g class="node-group">
+              <circle cx="380" cy="135" r="40" fill="white" stroke="#3DBCB5" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="380" y="129" text-anchor="middle" font-size="18" fill="#3DBCB5" font-weight="700">P8</text>
+              <text x="380" y="149" text-anchor="middle" font-size="20" fill="#718096">⚡</text>
+            </g>
+            <g class="node-label">
+              <text x="380" y="75" text-anchor="middle" font-size="15" fill="white" font-weight="600">Short Expression,</text>
+              <text x="380" y="95" text-anchor="middle" font-size="14" fill="#a0aec0">Inner Function, Main Function</text>
+            </g>
+
+            <!-- Node 9: Higher Order Function -->
+            <g class="node-group">
+              <circle cx="660" cy="100" r="40" fill="white" stroke="#42C6BF" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="660" y="94" text-anchor="middle" font-size="18" fill="#42C6BF" font-weight="700">P9</text>
+              <text x="660" y="114" text-anchor="middle" font-size="20" fill="#718096">🎯</text>
+            </g>
+            <g class="node-label">
+              <text x="660" y="162" text-anchor="middle" font-size="15" fill="white" font-weight="600">Higher Order Function,</text>
+              <text x="660" y="182" text-anchor="middle" font-size="14" fill="#a0aec0">Anonymous Function, Scope</text>
+            </g>
+
+            <!-- Node 10: Closure -->
+            <g class="node-group">
+              <circle cx="1080" cy="55" r="40" fill="white" stroke="#4FD1C5" stroke-width="3.5" filter="url(#nodeShadow)" />
+              <text x="1080" y="49" text-anchor="middle" font-size="18" fill="#4FD1C5" font-weight="700">P10</text>
+              <text x="1080" y="69" text-anchor="middle" font-size="20" fill="#718096">🧪</text>
+            </g>
+            <g class="node-label">
+              <text x="1080" y="118" text-anchor="middle" font-size="15" fill="white" font-weight="600">Closure, Recursive Function,</text>
+              <text x="1080" y="138" text-anchor="middle" font-size="14" fill="#a0aec0">Test Evaluasi</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: FASE 4 — OOP DASAR ==================== -->
+    <section class="slide slide-light" id="slide-5">
+      <div class="slide-inner">
+        <div class="slide-header-light">
+          <span class="phase-badge phase-4">FASE 4</span>
+          <h2 class="slide-title-dark">Object-Oriented Programming Dasar</h2>
+          <p class="slide-subtitle-dark">
+            Pertemuan 11 — 16 &nbsp;|&nbsp; Fondasi OOP
+          </p>
+        </div>
+        <div class="oop-grid">
+          <div class="oop-card" style="--delay: 0.1s">
+            <div class="oop-card-num">P11</div>
+            <h4>Pengenalan OOP</h4>
+            <div class="oop-topics">
+              <span>Membuat Project</span><span>Class</span><span>Object</span
+              ><span>Field</span><span>Method</span>
+            </div>
+          </div>
+          <div class="oop-card" style="--delay: 0.2s">
+            <div class="oop-card-num">P12</div>
+            <h4>Expression & Extension</h4>
+            <div class="oop-topics">
+              <span>Method Expression Body</span><span>Extension Method</span>
+            </div>
+          </div>
+          <div class="oop-card" style="--delay: 0.3s">
+            <div class="oop-card-num">P13</div>
+            <h4>Constructor & Operator</h4>
+            <div class="oop-topics">
+              <span>Constructor</span><span>Operator</span
+              ><span>Variable Shadowing</span>
+            </div>
+          </div>
+          <div class="oop-card" style="--delay: 0.4s">
+            <div class="oop-card-num">P14</div>
+            <h4>Keyword & Parameter</h4>
+            <div class="oop-topics">
+              <span>This Keyword</span
+              ><span>Initializing Formal Parameter</span>
+            </div>
+          </div>
+          <div class="oop-card" style="--delay: 0.5s">
+            <div class="oop-card-num">P15</div>
+            <h4>Advanced Constructor</h4>
+            <div class="oop-topics">
+              <span>Named Constructor</span><span>Redirecting</span
+              ><span>Constant</span><span>Factory Constructor</span>
+            </div>
+          </div>
+          <div class="oop-card" style="--delay: 0.6s">
+            <div class="oop-card-num">P16</div>
+            <h4>Inheritance & Overriding</h4>
+            <div class="oop-topics">
+              <span>Initializer List</span><span>Cascade Notation</span
+              ><span>Inheritance</span><span>Method Overriding</span
+              ><span>Field Overriding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: FASE 5 — OOP LANJUTAN ==================== -->
+    <section class="slide slide-dark" id="slide-6">
+      <div class="slide-inner">
+        <div class="slide-header">
+          <span class="phase-badge phase-5">FASE 5</span>
+          <h2 class="slide-title">OOP Lanjutan & Evaluasi</h2>
+          <p class="slide-subtitle-text">
+            Pertemuan 17 — 24 &nbsp;|&nbsp; Menguasai OOP sepenuhnya
+          </p>
+        </div>
+        <div class="advanced-grid">
+          <div class="adv-card" style="--delay: 0.05s">
+            <div class="adv-num">P17</div>
+            <div class="adv-title">Polymorphism & Import</div>
+            <div class="adv-tags">
+              <span>Super Keyword</span><span>Super Constructor</span
+              ><span>Object Class</span><span>Polymorphism</span
+              ><span>Type Check & Casts</span><span>Import</span>
+            </div>
+          </div>
+          <div class="adv-card" style="--delay: 0.1s">
+            <div class="adv-num">P18</div>
+            <div class="adv-title">Abstract & Modifier</div>
+            <div class="adv-tags">
+              <span>Abstract Class</span><span>Abstract Method</span
+              ><span>Access Modifier</span>
+            </div>
+          </div>
+          <div class="adv-card" style="--delay: 0.15s">
+            <div class="adv-num">P19</div>
+            <div class="adv-title">Getter, Setter & Interface</div>
+            <div class="adv-tags">
+              <span>Getter dan Setter</span><span>Interface</span>
+            </div>
+          </div>
+          <div class="adv-card" style="--delay: 0.2s">
+            <div class="adv-num">P20</div>
+            <div class="adv-title">Multiple Inheritance</div>
+            <div class="adv-tags">
+              <span>Multiple Interface Inheritance</span>
+            </div>
+          </div>
+          <div class="adv-card" style="--delay: 0.25s">
+            <div class="adv-num">P21</div>
+            <div class="adv-title">Mixin & Equality</div>
+            <div class="adv-tags">
+              <span>Mixin</span><span>ToString Method</span
+              ><span>Equal Operator</span><span>HashCode Getter</span>
+            </div>
+          </div>
+          <div class="adv-card" style="--delay: 0.3s">
+            <div class="adv-num">P22</div>
+            <div class="adv-title">Callable & Typedef</div>
+            <div class="adv-tags">
+              <span>No Such Method</span><span>Callable Class</span
+              ><span>Typedef</span>
+            </div>
+          </div>
+          <div class="adv-card" style="--delay: 0.35s">
+            <div class="adv-num">P23</div>
+            <div class="adv-title">Static, Enum & Error</div>
+            <div class="adv-tags">
+              <span>Static</span><span>Enum</span><span>Exception</span
+              ><span>Error</span><span>Metadata</span><span>Test Evaluasi</span>
+            </div>
+          </div>
+          <div class="adv-card highlight-card" style="--delay: 0.4s">
+            <div class="adv-num">P24</div>
+            <div class="adv-title">🏆 Mini Project</div>
+            <div class="adv-tags">
+              <span>Evaluasi</span><span>Mini Project 1</span
+              ><span>Aplikasi Dart CLI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 8: BEST PRACTICES ==================== -->
+    <section class="slide slide-light" id="slide-7">
+      <div class="slide-inner">
+        <div class="slide-header-light">
+          <h2 class="slide-title-dark">Roadmap Best Practices</h2>
+          <p class="slide-subtitle-dark">
+            Tips dan strategi untuk sukses belajar Dart
+          </p>
+        </div>
+        <div class="bp-grid">
+          <div class="bp-card">
+            <div class="bp-card-header">
+              <div class="bp-toggle on"></div>
+              <span class="bp-label">KONSISTEN BELAJAR</span>
+              <span class="bp-icon">📅</span>
+            </div>
+            <p>
+              Luangkan waktu belajar setiap hari minimal 1-2 jam. Konsistensi
+              lebih penting dari durasi yang panjang.
+            </p>
+          </div>
+          <div class="bp-card">
+            <div class="bp-card-header">
+              <div class="bp-toggle on"></div>
+              <span class="bp-label">PRAKTEK LANGSUNG</span>
+              <span class="bp-icon">💻</span>
+            </div>
+            <p>
+              Setiap materi yang dipelajari harus langsung dipraktekkan dengan
+              menulis kode sendiri, bukan hanya membaca.
+            </p>
+          </div>
+          <div class="bp-card">
+            <div class="bp-card-header">
+              <div class="bp-toggle on"></div>
+              <span class="bp-label">CATAT & REVIEW</span>
+              <span class="bp-icon">📝</span>
+            </div>
+            <p>
+              Buat catatan ringkas dari setiap pertemuan dan review secara
+              berkala agar materi tetap diingat.
+            </p>
+          </div>
+          <div class="bp-card">
+            <div class="bp-card-header">
+              <div class="bp-toggle"></div>
+              <span class="bp-label">SKIP MATERI</span>
+              <span class="bp-icon">⏭️</span>
+            </div>
+            <p>
+              Jangan melewati materi dasar. Setiap bab adalah fondasi untuk bab
+              berikutnya. Ikuti urutan roadmap.
+            </p>
+          </div>
+          <div class="bp-card">
+            <div class="bp-card-header">
+              <div class="bp-toggle"></div>
+              <span class="bp-label">BELAJAR SENDIRI</span>
+              <span class="bp-icon">🚫</span>
+            </div>
+            <p>
+              Jangan ragu bertanya kepada teman atau mentor. Diskusi membantu
+              pemahaman yang lebih dalam.
+            </p>
+          </div>
+          <div class="bp-card">
+            <div class="bp-card-header">
+              <div class="bp-toggle on"></div>
+              <span class="bp-label">BUAT PROJECT</span>
+              <span class="bp-icon">🚀</span>
+            </div>
+            <p>
+              Setelah menguasai dasar, langsung buat mini project. Pengalaman
+              nyata lebih berharga dari teori.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

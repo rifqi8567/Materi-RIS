@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PERINGATAN KERAS & SUMPAH</title>
+    <link rel="icon" type="image/png" href="Dart1.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="oath-body">
+    <div class="background-wrapper">
+      <div class="particles" id="particles-js"></div>
+      <div class="blob-container">
+        <!-- Red blobs for scary aesthetic -->
+        <div class="blob" style="background: linear-gradient(45deg, rgba(255, 0, 0, 0.3), rgba(150, 0, 0, 0.2));"></div>
+        <div class="blob" style="background: linear-gradient(45deg, rgba(200, 0, 0, 0.25), rgba(100, 0, 0, 0.15)); animation-delay: -5s;"></div>
+        <div class="blob" style="background: linear-gradient(45deg, rgba(255, 50, 50, 0.15), rgba(100, 0, 0, 0.1)); animation-delay: -10s;"></div>
+      </div>
+    </div>
+
+    <main class="oath-page">
+      <div class="oath-container">
+        <img src="Dart1.png" alt="Dart Logo" class="oath-logo" />
+        <h1 class="oath-title">PERJANJIAN SUCI & SUMPAH</h1>
+        <div class="oath-content">
+          <p class="oath-text heavy-warning">
+            SAYA BERSUMPAH ATAS NAMA ALLAH YANG DITANGANNYA HIDUP DAN MATIKU , SAYA ( SEBAGAI PEMBELI )BERSUMPAH BAHWA SAYA <strong>TIDAK AKAN</strong> MENYEBARKANNYA KE ORANG LAIN DALAM BENTUK APAPUN DAN DENGAN ALASAN APAPUN!
+          </p>
+          <p class="oath-text curse-warning">
+            ⚠️ PERINGATAN KERAS: Barang siapa yang berani menyebarkan web ini mau itu kode dll maka sesuatu yang buruk, super buruk akan terjadi untuk antum dan keluarga antum di dunia dan akhirat! Tidak ada celah sama sekali untuk melanggar alasan ini.
+          </p>
+          
+          <div class="quran-quote">
+            <p class="arabic">وَأَوْفُوا۟ بِعَهْدِ ٱللَّهِ إِذَا عَٰهَدتُّمْ وَلَا تَنقُضُوا۟ ٱلْأَيْمَٰنَ بَعْدَ تَوْكِيدِهَا وَقَدْ جَعَلْتُمُ ٱللَّهَ عَلَيْكُمْ كَفِيلًا ۚ إِنَّ ٱللَّهَ يَعْلَمُ مَا تَفْعَلُونَ</p>
+            <p class="translation">"Dan tepatilah perjanjian dengan Allah apabila kamu berjanji dan janganlah kamu membatalkan sumpah-sumpah(mu) itu, sesudah meneguhkannya, sedang kamu telah menjadikan Allah sebagai saksimu (terhadap sumpah-sumpahmu itu). Sesungguhnya Allah mengetahui apa yang kamu perbuat."</p>
+            <p class="surah">(QS. An-Nahl: 91)</p>
+          </div>
+        </div>
+
+        <a href="#" id="btn-oath-agree" class="btn-oath-agree">
+          OK, SAYA MENYETUJUI & BERSUMPAH
+        </a>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+      // Saat tombol disetujui ditekan, catat di sessionStorage
+      document.getElementById('btn-oath-agree').addEventListener('click', function(e) {
+        e.preventDefault();
+        sessionStorage.setItem('oathAgreed', 'true');
+        window.location.href = 'home.html';
+      });
+    </script>
+  </body>
+</html>

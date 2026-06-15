@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judul Dokumen</title>
+    
+    <link rel="stylesheet" href="selector.css" />
+  </head>
+  <body>
+    <div id="special">
+      <p>Ini merupakan konten di dalam sebuah div yang diberi id special.</p>
+    </div>
+    <div>
+      <p>Ini merupakan konten di dalam sebuah div biasa.</p>
+    </div>
+
+    <!-- Attribute selector merupakan cara menetapkan target elemen berdasarkan sebuah atribut yang digunakan atau bahkan bisa lebih spesifik dengan nilainya. -->
+    <ul>
+      <li><a href="#internal">Internal link</a></li>
+      <li><a href="http://example.com">Example link</a></li>
+      <li><a href="#InSensitive">Insensitive internal link</a></li>
+      <li><a href="http://example.org">Example org link</a></li>
+    </ul>
+
+        <p>
+      Ini merupakan paragraf biasa atau tidak menerapkan atribut apapun. Maka
+      teks pada paragraf ini akan berwarna hijau
+    </p>
+    <p lang="en-us">
+      This is an English paragraph contains en-us value of lang attribute, so
+      this text will be green and italic.
+    </p>
+
+    <h1>Ini merupakan sebuah header biasa</h1>
+    <h1 lang="en-us">This is an English Header</h1>
+
+    <p class="warning">
+      Perhatikan paragraf ini! Paragraf ini merupakan paragraf yang memiliki
+      kelas bernilai warning, sehingga teks dari paragraf ini akan berwarna
+      merah
+    </p>
+
+    <div id="content">
+      <p>
+        Ini merupakan sebuah teks di dalam sebuah div yang memiliki id bernilai
+        "content", seharusnya paragraf ini dibungkus dalam border yang memiliki
+        padding 20px
+      </p>
+    </div>
+    
+  </body>
+</html>
+
+<!-- | **Syntax**      | **Description**                                                                           |
+| --------------- | ----------------------------------------------------------------------------------------- |
+| `[attr]`        | Menargetkan elemen yang memiliki atribut **attr**.                                        |
+| `[attr=value]`  | Menargetkan elemen dengan atribut **attr** yang nilainya sama dengan **value**.           |
+| `[attr~=value]` | Menargetkan elemen dengan atribut **attr**, di mana salah satu nilainya adalah **value**. |
+| `[attr^=value]` | Menargetkan elemen dengan atribut **attr** yang nilainya **diawali** dengan **value**.    |
+| `[attr$=value]` | Menargetkan elemen dengan atribut **attr** yang nilainya **diakhiri** dengan **value**.   |
+| `[attr*=value]` | Menargetkan elemen dengan atribut **attr** yang nilainya **mengandung** **value**.        | -->
+
+<!-- Universal Selector -->
+
+<!-- Universal selector digunakan untuk diterapkan pada seluruh elemen. Namun, selector ini juga bisa secara spesifik menargetkan sebuah elemen dengan menggabungkannya bersama selector yang lain. -->

@@ -1,0 +1,42 @@
+ .first {
+  background-color: #60d0a8;
+   width: 200px;
+  height: 200px;
+}
+ 
+.second {
+  background-color: #6495ed;
+   width: 200px;
+  height: 200px;
+  position: relative;
+  margin: 10px;
+}
+ 
+.third {
+  background-color: #ffa500;
+   width: 200px;
+  height: 200px;
+}
+
+h1{
+    background-color: aqua;
+    padding: 20px;
+}
+
+p{
+    width: 450px;
+    position: absolute;
+}
+
+.relative{
+    position: relative;
+    top: 10PX;
+    left: 100px;
+}
+
+.fixed{
+      position: fixed;
+  top: 0;
+  left: 0;
+}
+

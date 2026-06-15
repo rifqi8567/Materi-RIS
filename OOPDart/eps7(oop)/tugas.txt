@@ -1,0 +1,7 @@
+buat kelas dan object dan
+ implementasikan akses modifire (public, private)
+ utk menginput data object gunakan dart i/o
+ tdk menggunakan konstraktor dan inisialisasi
+ class object nya pohon (nama_pohon, tinggi, umur, isakar [pake bolean
+ true: akar tunggang
+ false: akar serabut])

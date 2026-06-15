@@ -1,0 +1,19 @@
+.flex{
+    display: flex;
+    flex-direction: row row-reverse  column  column-reverse;
+    flex-wrap: nowrap wrap wrap-reverse;
+}
+
+/* Berikut adalah penjelasan value dari properti flex-direction.
+
+*Row: flex items akan disusun secara horizontal dari kiri ke kanan.
+*Row-reverse: flex items akan disusun secara horizontal, tetapi berarah terbalik (kanan ke kiri).
+*Column: flex items akan disusun secara vertikal dari atas ke bawah.*
+*Column-reverse: flex items akan disusun secara vertikal, tetapi dengan arah terbalik (bawah ke atas). */
+
+/* Berikut adalah penjelasan setiap value dari properti flex-wrap.
+
+nowrap: seluruh flex items hanya akan ditempatkan dalam satu baris meskipun sangat banyak jumlahnya.
+wrap: nilai ini menyebabkan flex items akan diletakkan ke baris yang baru (berikutnya) sehingga menjadi multiple lines.
+wrap-reverse: meskipun mirip dengan wrap, nilai ini akan menyebabkan beberapa flex items ditempatkan dengan menambahkan baris sebelumnya. */
+

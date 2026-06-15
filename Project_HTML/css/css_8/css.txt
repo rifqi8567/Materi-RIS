@@ -1,0 +1,47 @@
+Pada asalnya, flex items akan dijajarkan secara horizontal (row), yaitu dimulai dari main-start ke main-end (main axis). Namun, jangan khawatir, kita bisa mengubahnya menggunakan properti yang memiliki peran tersebut. Kita akan mempelajarinya dalam materi mendatang.
+
+Main axis: main axis dari flex container adalah arah sumbu utama untuk flex item dijajarkan atau ditata. Perlu diingat, arah dari main axis tidak selalu horizontal. Hal ini bergantung terhadap value dari properti flex-direction.
+
+Main-start | main-end: flex item akan ditempatkan dalam flex container yang berawal dari main-start dan main-end.
+
+Main size: lebar atau tinggi dari flex item yang diposisikan pada sumbu utama (main axis).
+
+Cross axis: sumbu yang arahnya tegak lurus dengan main axis. Biasanya ini terjadi ketika flexbox menerapkan value wrap pada properti flex-wrap sehingga susunan layout terlihat dua dimensi.
+
+Cross-start | cross-end: flex item yang memenuhi ruang kosong flex container secara vertikal, mulai dari cross-start hingga cross end. Hal ini dapat kita atur menggunakan properti align-items, align-self, dan align-content.
+
+Cross size: lebar atau tinggi dari sebuah flex item yang ditempatkan pada dimensi cross.
+
+
+
+Berikut adalah penjelasan setiap value dari properti justify-content.
+
+Flex-start: peletakan child element akan dimulai dari main-start.
+Flex-end: peletakan child element dimulai dari main-end.
+Center: child element akan diletakkan di tengah parent child.
+Space-between: child element akan tersusun secara merata, elemen pertama berada di tepi main-start dan elemen kedua berada di tepi main-end. Jika child element lebih dari dua, elemen lainnya akan didistribusikan berada di tengah dengan jarak yang sama.
+Space-around: setiap child element akan memiliki panjang celah yang sama pada sisi horizontal.
+Space-evenly: setiap child element akan memiliki jarak yang setara, termasuk jarak ke tepi main-start dan main-end.
+
+
+Berikut adalah penjelasan setiap value dari properti align-items.
+
+Stretch: melebar hingga memenuhi container dalam cross axis. Setiap child element akan memiliki nilai height yang sama, meskipun isi konten berbeda.
+Flex-start: setiap child element akan memiliki ukuran height sesuai dengan isi konten serta seluruhnya akan berada di tepi cross-start.
+Flex-end: setiap child element akan memiliki ukuran height sesuai dengan isi konten serta seluruhnya akan berada di tepi cross-end.
+Center: setiap child element memiliki ukuran height sesuai dengan isi konten dan secara vertikal posisi elemen berada di tengah.
+Baseline: nilai pada asalnya akan menyerupai flex-start. Namun, jika konten pertama pada masing-masing child element memiliki ukuran height yang berbeda, child element lainnya akan menyesuaikan posisinya secara cross axis dari cross-start.
+
+
+Berikut adalah penjelasan setiap value dari properti ini.
+
+Normal (default): Jika kita tidak menerapkan value pada align content, flex items akan diposisikan secara default.
+Flex-start: flex items ditata pada permulaan flex container.
+Flex-end: flex items ditata pada akhir flex container.
+Center: flex items diposisikan di tengah flex container.
+Space-between: flex items akan disebar secara merata, item pertama akan diposisikan pada cross-start dan item terakhir akan diposisikan pada cross-end.
+Space-around: flex items akan disebar secara merata dengan jarak celah yang sama juga.
+Space-evenly: flex items akan disebar secara merata dengan jarak yang merata juga.
+
+
+
